@@ -6,7 +6,7 @@
 
 ## What changed
 
-Its risk score rose by 4 points from the prior quarter, to 28 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Amber.
+Its risk score rose by 3 points from the prior quarter, to 28 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Amber.
 
 ## Key numbers explained
 

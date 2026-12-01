@@ -1,16 +1,16 @@
 # Alphabet (GOOGL): credit note
 
-**Alphabet is stretched in places: risk score 26 out of 100.**
+**Alphabet is stretched in places: risk score 25 out of 100.**
 
 *Period ended 30 Sep 2026. Status: Amber.*
 
 ## What changed
 
-Its risk score rose by 7 points from the prior quarter, to 26 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Amber.
+Its risk score rose by 6 points from the prior quarter, to 25 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Amber.
 
 ## Key numbers explained
 
-Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 89% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 16% of total debt. Debt rose by 374% over the past year. The current ratio is 2.79x, a gauge of short-term liquidity. Operating margin rose by 1.1 percentage points year on year. The share price sits 32% below its one-year high.
+Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 89% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 16% of total debt. Debt rose by 374% over the past year. The current ratio is 2.79x, a gauge of short-term liquidity. Operating margin rose by 1.1 percentage points year on year. The share price sits 27% below its one-year high.
 
 ## Risks
 
