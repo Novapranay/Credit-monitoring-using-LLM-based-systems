@@ -1,12 +1,12 @@
 # Broadcom (AVGO): credit note
 
-**Broadcom is on solid footing: risk score 4 out of 100.**
+**Broadcom is on solid footing: risk score 3 out of 100.**
 
 *Period ended 2 Aug 2026. Status: Green.*
 
 ## What changed
 
-Its risk score was little changed from the prior quarter, at 4 out of 100 for the period ended 2 Aug 2026. Its status is unchanged at Green.
+Its risk score was little changed from the prior quarter, at 3 out of 100 for the period ended 2 Aug 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 
