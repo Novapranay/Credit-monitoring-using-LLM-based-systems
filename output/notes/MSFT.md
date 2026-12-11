@@ -6,11 +6,11 @@
 
 ## What changed
 
-Its risk score fell by 1 points from the prior quarter, to 6 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Green.
+Its risk score was little changed from the prior quarter, at 6 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 
-Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 69% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 169% of total debt. Debt fell by 18% over the past year. The current ratio is 1.22x, a gauge of short-term liquidity. Operating margin rose by 0.8 percentage points year on year. The share price sits 18% below its one-year high.
+Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 69% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 169% of total debt. Debt fell by 18% over the past year. The current ratio is 1.22x, a gauge of short-term liquidity. Operating margin rose by 0.8 percentage points year on year. The share price sits 21% below its one-year high.
 
 ## Risks
 
