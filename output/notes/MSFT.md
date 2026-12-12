@@ -1,12 +1,12 @@
 # Microsoft (MSFT): credit note
 
-**Microsoft is on solid footing: risk score 6 out of 100.**
+**Microsoft is on solid footing: risk score 7 out of 100.**
 
 *Period ended 30 Sep 2026. Status: Green.*
 
 ## What changed
 
-Its risk score was little changed from the prior quarter, at 6 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Green.
+Its risk score was little changed from the prior quarter, at 7 out of 100 for the period ended 30 Sep 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 

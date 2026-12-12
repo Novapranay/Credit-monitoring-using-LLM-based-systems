@@ -10,7 +10,7 @@ Its risk score rose by 3 points from the prior quarter, to 11 out of 100 for the
 
 ## Key numbers explained
 
-Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 14% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 107% of total debt. Debt rose by 0% over the past year. The current ratio is 1.39x, a gauge of short-term liquidity. Operating margin rose by 2.5 percentage points year on year. The share price sits 55% below its one-year high.
+Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 14% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 107% of total debt. Debt rose by 0% over the past year. The current ratio is 1.39x, a gauge of short-term liquidity. Operating margin rose by 2.5 percentage points year on year. The share price sits 54% below its one-year high.
 
 ## Risks
 
