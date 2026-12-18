@@ -1,16 +1,16 @@
 # Broadcom (AVGO): credit note
 
-**Broadcom is on solid footing: risk score 2 out of 100.**
+**Broadcom is on solid footing: risk score 1 out of 100.**
 
 *Period ended 1 Nov 2026. Status: Green.*
 
 ## What changed
 
-Its risk score was little changed from the prior quarter, at 2 out of 100 for the period ended 1 Nov 2026. Its status is unchanged at Green.
+Its risk score fell by 1 points from the prior quarter, to 1 out of 100 for the period ended 1 Nov 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 
-Net debt equals 0.6 years of operating cash flow, a measure of how long operations would take to repay borrowings. Capital spending absorbs 4% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 79% of total debt. Debt fell by 12% over the past year. The current ratio is 2.94x, a gauge of short-term liquidity. Operating margin rose by 11.5 percentage points year on year. The share price sits 25% below its one-year high.
+Net debt equals 0.6 years of operating cash flow, a measure of how long operations would take to repay borrowings. Capital spending absorbs 4% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 79% of total debt. Debt fell by 12% over the past year. The current ratio is 2.94x, a gauge of short-term liquidity. Operating margin rose by 11.5 percentage points year on year. The share price sits 19% below its one-year high.
 
 ## Risks
 
