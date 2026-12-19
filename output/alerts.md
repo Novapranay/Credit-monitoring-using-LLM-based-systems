@@ -4,13 +4,13 @@ Demonstration on public SEC data. Not investment advice.
 
 ## AI-bubble lens
 
-Across 13 scored companies, trailing-twelve-month capex is **$689bn** against operating cash flow of **$1,023bn** (67%). Total debt is **$647bn**, up 88% year on year. 3 name(s) spend more on capex than they generate in operating cash flow: AMZN, EQIX, APLD.
+Across 13 scored companies, trailing-twelve-month capex is **$697bn** against operating cash flow of **$1,063bn** (66%). Total debt is **$647bn**, up 90% year on year. 3 name(s) spend more on capex than they generate in operating cash flow: AMZN, EQIX, APLD.
 
 ## Status now
 
 - **Red**: APLD, EQIX
 - **Amber**: AMD, GOOGL, AMZN, META, NVDA
-- **Green**: MU, INTC, MSFT, VRT, DELL, AVGO
+- **Green**: INTC, MSFT, VRT, DELL, AVGO, MU
 
 ## Medium severity
 
@@ -21,13 +21,12 @@ Across 13 scored companies, trailing-twelve-month capex is **$689bn** against op
 - **AMZN** (Trigger, period to 2026-09-30): WATCH: debt more than doubled in a year
 - **APLD** (Trigger, period to 2026-08-31): WATCH: capex is above one and a half times operating cash flow
 - **APLD** (Trigger, period to 2026-08-31): WATCH: debt more than doubled in a year
-- **DELL** (Metric breach (new), period to 2026-10-30): share price drawdown from the one-year high is in the risky range (3.0 of 4 risk points)
 - **GOOGL** (Trigger, period to 2026-09-30): WATCH: debt more than doubled in a year
 - **INTC** (Metric breach (new), period to 2026-09-26): share price drawdown from the one-year high is in the risky range (4.0 of 4 risk points)
 - **META** (Metric breach (new), period to 2026-09-30): operating margin change (year on year) is in the risky range (4.0 of 4 risk points)
 - **META** (Trigger, period to 2026-09-30): WATCH: debt more than doubled in a year
 - **NVDA** (Trigger, period to 2026-10-25): WATCH: debt more than doubled in a year
-- **VRT** (Metric breach (new), period to 2026-09-30): share price drawdown from the one-year high is in the risky range (3.7 of 4 risk points)
+- **VRT** (Metric breach (new), period to 2026-09-30): share price drawdown from the one-year high is in the risky range (3.4 of 4 risk points)
 
 ## Standing readings in the risky range
 
