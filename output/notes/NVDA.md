@@ -1,12 +1,12 @@
 # NVIDIA (NVDA): credit note
 
-**NVIDIA is stretched in places: risk score 22 out of 100.**
+**NVIDIA is stretched in places: risk score 21 out of 100.**
 
 *Period ended 25 Oct 2026. Status: Amber.*
 
 ## What changed
 
-Its risk score rose by 6 points from the prior quarter, to 22 out of 100 for the period ended 25 Oct 2026. Its status is unchanged at Amber.
+Its risk score rose by 6 points from the prior quarter, to 21 out of 100 for the period ended 25 Oct 2026. Its status is unchanged at Amber.
 
 ## Key numbers explained
 
