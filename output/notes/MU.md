@@ -1,16 +1,16 @@
 # Micron (MU): credit note
 
-**Micron is on solid footing: risk score 6 out of 100.**
+**Micron is on solid footing: risk score 7 out of 100.**
 
 *Period ended 3 Dec 2026. Status: Green.*
 
 ## What changed
 
-Its risk score rose by 6 points from the prior quarter, to 6 out of 100 for the period ended 3 Dec 2026. Its status is unchanged at Green.
+Its risk score rose by 6 points from the prior quarter, to 7 out of 100 for the period ended 3 Dec 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 
-Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 30% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 1918% of total debt. Debt fell by 60% over the past year. The current ratio is 4.11x, a gauge of short-term liquidity. Operating margin rose by 47.2 percentage points year on year. The share price sits 39% below its one-year high.
+Cash and short-term investments exceed debt, so the company is in a net cash position. Capital spending absorbs 30% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 1918% of total debt. Debt fell by 60% over the past year. The current ratio is 4.11x, a gauge of short-term liquidity. Operating margin rose by 47.2 percentage points year on year. The share price sits 41% below its one-year high.
 
 ## Risks
 
