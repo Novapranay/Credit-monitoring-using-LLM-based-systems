@@ -6,7 +6,7 @@
 
 ## What changed
 
-Its risk score rose by 1 points from the prior quarter, to 20 out of 100 for the period ended 30 Oct 2026. Its status is unchanged at Green.
+Its risk score rose by 0 points from the prior quarter, to 20 out of 100 for the period ended 30 Oct 2026. Its status is unchanged at Green.
 
 ## Key numbers explained
 

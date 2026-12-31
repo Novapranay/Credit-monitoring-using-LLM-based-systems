@@ -14,7 +14,7 @@ Across 13 scored companies, trailing-twelve-month capex is **$697bn** against op
 
 ## Medium severity
 
-- **AMD** (Status change, period to 2026-09-26): Green to Amber (score 0 to 18): debt growth (year on year) added 15.0 score points (0.0 to 4.0 of 4 risk points); share price drawdown from the one-year high added 2.4 score points (0.2 to 1.2 of 4 risk points)
+- **AMD** (Status change, period to 2026-09-26): Green to Amber (score 0 to 18): debt growth (year on year) added 15.0 score points (0.0 to 4.0 of 4 risk points); share price drawdown from the one-year high added 2.5 score points (0.2 to 1.2 of 4 risk points)
 - **AMD** (Metric breach (new), period to 2026-09-26): debt growth (year on year) is in the risky range (4.0 of 4 risk points)
 - **AMD** (Trigger, period to 2026-09-26): WATCH: debt more than doubled in a year
 - **AMZN** (Metric breach (new), period to 2026-09-30): capex / operating cash flow is in the risky range (3.1 of 4 risk points)
@@ -26,7 +26,7 @@ Across 13 scored companies, trailing-twelve-month capex is **$697bn** against op
 - **META** (Metric breach (new), period to 2026-09-30): operating margin change (year on year) is in the risky range (4.0 of 4 risk points)
 - **META** (Trigger, period to 2026-09-30): WATCH: debt more than doubled in a year
 - **NVDA** (Trigger, period to 2026-10-25): WATCH: debt more than doubled in a year
-- **VRT** (Metric breach (new), period to 2026-09-30): share price drawdown from the one-year high is in the risky range (3.6 of 4 risk points)
+- **VRT** (Metric breach (new), period to 2026-09-30): share price drawdown from the one-year high is in the risky range (3.7 of 4 risk points)
 
 ## Standing readings in the risky range
 

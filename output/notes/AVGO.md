@@ -10,7 +10,7 @@ Its risk score fell by 2 points from the prior quarter, to 1 out of 100 for the 
 
 ## Key numbers explained
 
-Net debt equals 0.6 years of operating cash flow, a measure of how long operations would take to repay borrowings. Capital spending absorbs 4% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 79% of total debt. Debt fell by 12% over the past year. The current ratio is 2.94x, a gauge of short-term liquidity. Operating margin rose by 11.5 percentage points year on year. The share price sits 17% below its one-year high.
+Net debt equals 0.6 years of operating cash flow, a measure of how long operations would take to repay borrowings. Capital spending absorbs 4% of operating cash flow; a figure above full coverage means the buildout is funded from reserves or new borrowing. Free cash flow is 79% of total debt. Debt fell by 12% over the past year. The current ratio is 2.94x, a gauge of short-term liquidity. Operating margin rose by 11.5 percentage points year on year. The share price sits 18% below its one-year high.
 
 ## Risks
 

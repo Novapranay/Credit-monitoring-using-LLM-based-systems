@@ -6,7 +6,7 @@
 
 ## What changed
 
-Its risk score rose by 17 points from the prior quarter, to 18 out of 100 for the period ended 26 Sep 2026. Its status moved from Green to Amber; the largest driver was debt growth (year on year).
+Its risk score rose by 18 points from the prior quarter, to 18 out of 100 for the period ended 26 Sep 2026. Its status moved from Green to Amber; the largest driver was debt growth (year on year).
 
 ## Key numbers explained
 
